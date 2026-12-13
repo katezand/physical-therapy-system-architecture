@@ -48,6 +48,9 @@ physical-therapy-software-architecture/
 
 ## Authorship
 Ekaterina Zandian
+
 Department of Computer Science  
+
 California State University, Fullerton  
+
 Fall 2026
