@@ -43,6 +43,7 @@ physical-therapy-software-architecture/
 ## Documentation
 
 **[Technical Report](docs/physical-therapy-system-architecture.pdf)**
+
 **[Architectural Diagrams](diagrams/)**
 
 ## Authorship
